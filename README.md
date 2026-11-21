@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lh123aa/cortex/releases/latest"><img src="https://img.shields.io/badge/下载-v4.0.1-7B61FF?style=flat-square" alt="Version"></a>
+  <a href="https://github.com/lh123aa/cortex/releases/latest"><img src="https://img.shields.io/badge/下载-v4.0.2-7B61FF?style=flat-square" alt="Version"></a>
   <img src="https://img.shields.io/badge/许可-Apache--2.0-blue?style=flat-square" alt="License">
   <img src="https://img.shields.io/badge/二进制-33--36MB-green?style=flat-square" alt="Size">
   <img src="https://img.shields.io/badge/测试-24_24_包通过-success?style=flat-square" alt="Tests">
@@ -18,6 +18,20 @@
   <a href="https://github.com/lh123aa/cortex/stargazers"><img src="https://img.shields.io/github/stars/lh123aa/cortex?style=flat-square&logo=github" alt="Stars"></a>
   <a href="https://glama.ai/mcp/servers/lh123aa/cortex"><img src="https://glama.ai/mcp/servers/lh123aa/cortex/badges/score.svg" alt="Glama score"></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/lh123aa/cortex/releases/latest"><b>⬇ 下载 v4.0.2</b></a> ·
+  <a href="https://cortex.qataroasis.cc/trial"><b>免费试用 14 天（50 万篇）</b></a> ·
+  <a href="https://cortex.qataroasis.cc/desktop"><b>桌面版</b></a>
+</p>
+
+```bash
+# Windows（PowerShell）
+irm https://cortex.qataroasis.cc/install.ps1 | iex
+
+# macOS / Linux
+curl -fsSL https://cortex.qataroasis.cc/install.sh | sh
+```
 
 <p align="center">
   <a href="#-30-秒看到效果"><b>30 秒看到效果</b></a> ·
