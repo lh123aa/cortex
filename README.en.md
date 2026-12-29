@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Go-1.25+-00ADD8?style=for-the-badge&logo=go" alt="Go">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=for-the-badge" alt="Apache-2.0">
+  <img src="https://img.shields.io/badge/License-PolyForm--Noncommercial--1.0.0-blue?style=for-the-badge" alt="Apache-2.0">
   <img src="https://img.shields.io/badge/Version-4.0.1-blue?style=for-the-badge" alt="v4.0.1">
   <img src="https://goreportcard.com/badge/github.com/lh123aa/cortex?style=for-the-badge" alt="Go Report Card">
   <img src="https://img.shields.io/badge/Tests-24_24_packages-green?style=for-the-badge" alt="Tests">
@@ -176,7 +176,7 @@
 </tr>
 <tr>
   <td>License</td>
-  <td align="center">✅ <strong>Apache-2.0</strong><br><sub>Free use / modify / commercial</sub></td>
+  <td align="center">✅ <strong>PolyForm NC 1.0.0</strong><br><sub>Non-commercial use only</sub></td>
   <td align="center">✅ Apache 2.0</td>
   <td align="center">✅ MIT</td>
   <td align="center">✅ Apache 2.0</td>
@@ -491,7 +491,7 @@ Windows one-click script (no Go required):
 
 ## 📄 License
 
-**Apache License 2.0** — Free to use, modify, distribute, and commercialize (including closed-source products). Keep the copyright and license notices; see [NOTICE](NOTICE). Enterprise features are distributed separately under a commercial license.
+**PolyForm Noncommercial License 1.0.0** — Free to use, modify and distribute for non-commercial purposes only. Commercial use requires a separate written license from the author. Keep the copyright and license notices; see [NOTICE](NOTICE). Enterprise features are distributed separately under a commercial license.
 
 ---
 
@@ -521,7 +521,7 @@ Windows one-click script (no Go required):
 <p align="center">
   <strong>🧠 Cortex v4.0.1 — Give AI Agents a Memory</strong>
   <br>
-  <sub>Single Binary · Zero Config · MCP Native · 100% Local · Apache-2.0</sub>
+  <sub>Single Binary · Zero Config · MCP Native · 100% Local · PolyForm NC 1.0.0</sub>
 </p>
 
 <p align="center">
