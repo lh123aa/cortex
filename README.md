@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/lh123aa/cortex/releases/latest"><img src="https://img.shields.io/badge/下载-v4.0.2-7B61FF?style=flat-square" alt="Version"></a>
-  <img src="https://img.shields.io/badge/许可-Apache--2.0-blue?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/许可-PolyForm--Noncommercial--1.0.0-blue?style=flat-square" alt="License">
   <img src="https://img.shields.io/badge/二进制-33--36MB-green?style=flat-square" alt="Size">
   <img src="https://img.shields.io/badge/测试-24_24_包通过-success?style=flat-square" alt="Tests">
   <a href="https://github.com/lh123aa/cortex/actions"><img src="https://img.shields.io/github/actions/workflow/status/lh123aa/cortex/build.yml?style=flat-square&logo=github" alt="Build"></a>
@@ -112,7 +112,7 @@ Free 永久免费，功能不阉割，只限制文档数量。需要省时间的
 | 想把 2 万个笔记接进 Cursor，结果要装 Docker、跑向量库、配 5 个服务 | Dify / RAGFlow / AnythingLLM | **单文件 33–36 MB，`cortex start` 一条命令** |
 | 中文笔记搜不准（"机器学习"搜不到"机器学习模型"） | 通用分词器 | **CJK 专用分词**，标题与正文分别处理 |
 | 数据必须留在本地（客户资料、代码、病历） | 云端 RAG 服务 | **100% 本地**，只有你配的 embedding API 会出网 |
-| 云端按量计费，团队 10 个人每月几百刀 | 托管服务 | **Apache-2.0 免费**，自建零边际成本 |
+| 云端按量计费，团队 10 个人每月几百刀 | 托管服务 | **非商业免费（PolyForm NC）**，自建零边际成本 |
 
 ### 和同类工具的区别
 
@@ -124,7 +124,7 @@ Free 永久免费，功能不阉割，只限制文档数量。需要省时间的
 | 国内 embedding | **✅ 通义 / 智谱 / 文心** | ❌ | 部分 | ❌ |
 | MCP 原生 | **✅ 14 个工具 + 自动注册** | ✅ | 插件式 | ❌ |
 | Agent 记忆 | **✅ 独立记忆 API** | 会话级 | 会话级 | ❌ |
-| 许可 | **Apache-2.0** | MIT | Apache-2.0 + 附加条款 | Apache-2.0 |
+| 许可 | **PolyForm Noncommercial 1.0.0** | MIT | Apache-2.0 + 附加条款 | Apache-2.0 |
 
 > 诚实说明：Cortex 支持 **25 种格式**，比 XERJ（40+）少；没有 Elasticsearch 兼容 DSL；
 > 英文长尾查询比中文慢。这些是真实短板，不是谦虚。
@@ -475,7 +475,7 @@ cortex setup    # 交互式配置向导
 
 ## 🔐 开源与商业
 
-**开源版（Apache-2.0）功能完整可用，无功能阉割。**
+**公开源码版（PolyForm Noncommercial 1.0.0，仅限非商业使用）功能完整可用，无功能阉割。**
 
 | 能力 | 开源版现状 |
 |---|---|
@@ -553,19 +553,19 @@ CJK 单字分词 + 标题/正文分别处理 + 查询时 2-gram 展开。解决�
 
 欢迎 Issue、PR、文档修正。见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-Apache-2.0 下提交即按同许可授权（DCO）。企业版相关目录需要 CLA。
+PolyForm Noncommercial 1.0.0 下提交即按同许可授权（DCO）。企业版相关目录需要 CLA。
 
 ---
 
 ## 📄 许可证
 
-[Apache License 2.0](LICENSE) —— 可自由使用、修改、分发、商用（含闭源产品），保留 [NOTICE](NOTICE) 即可。
+[PolyForm Noncommercial License 1.0.0](LICENSE) —— 可自由用于非商业用途（使用、修改、分发），保留 [NOTICE](NOTICE) 即可；任何商业用途需另行取得作者书面授权。
 
-Apache-2.0 **不授予商标权**：「Cortex」名称与 Logo 需单独授权用于商业产品名。
+本许可证**不授予商标权**：「Cortex」名称与 Logo 需单独授权用于商业产品名。
 
 ---
 
 <p align="center">
-  <sub>单二进制 · 零配置 · MCP 原生 · 完全本地 · Apache-2.0</sub><br><br>
+  <sub>单二进制 · 零配置 · MCP 原生 · 完全本地 · PolyForm NC 1.0.0</sub><br><br>
   <b>如果这个项目帮你省下了折腾 RAG 栈的时间，欢迎 ⭐</b>
 </p>
